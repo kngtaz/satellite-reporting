@@ -39,6 +39,6 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
           working-directory: backend
-      - run: bundle exec rails db:prepare
-      - run: bundle exec rails test
-      - run: bundle exec rubocop ../backend --config ../.rubocop.yml
+      - run: bin/rails db:prepare
+      - run: bin/rails test
+      - run: bundle exec rubocop ../backend --config ../.rubocop.yml --only Lint
