@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+echo "Preparing database..."
+bundle exec rails db:prepare
+
+if [ "${SEED_DATABASE:-false}" = "true" ]; then
+  echo "Seeding database..."
+  bundle exec rails db:seed
+fi
+
+exec "$@"
