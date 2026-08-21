@@ -1,0 +1,1 @@
+{"total":1,"subtotal":1,"page":1,"per_page":250,"results":[{"id":40,"name":"RHEL 9 BaseOS","product":{"name":"Red Hat Enterprise Linux for x86_64"},"content_type":"yum","last_sync":{"result":"success","started_at":"2026-08-20T16:00:00Z","ended_at":"2026-08-20T16:15:00Z"}}]}

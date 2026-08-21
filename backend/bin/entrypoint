@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+echo "Preparing database..."
+bin/rails db:prepare
+
+if [ "${SEED_DATABASE:-false}" = "true" ]; then
+  echo "Seeding database..."
+  bin/rails db:seed
+fi
+
+exec "$@"

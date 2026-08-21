@@ -1,0 +1,38 @@
+{
+  "total": 2,
+  "subtotal": 2,
+  "page": 1,
+  "per_page": 250,
+  "results": [
+    {
+      "id": 101,
+      "name": "rhel9-app01.example.test",
+      "ip": "10.10.10.11",
+      "mac": "52:54:00:11:22:33",
+      "operatingsystem": {"title": "Red Hat Enterprise Linux 9.6"},
+      "architecture": {"name": "x86_64"},
+      "organization": {"name": "Enterprise"},
+      "location": {"name": "HQ"},
+      "hostgroup": {"name": "RHEL 9 Production"},
+      "content_view": {"name": "RHEL9-Base"},
+      "lifecycle_environment": {"name": "Production"},
+      "subscription_status_label": "Fully entitled",
+      "global_status_label": "OK",
+      "last_report": "2026-08-20T19:30:00Z",
+      "facts": {"memory::system::total": "16 GiB"}
+    },
+    {
+      "id": 102,
+      "name": "rhel8-db01.example.test",
+      "ip": "10.10.10.12",
+      "operatingsystem": {"title": "Red Hat Enterprise Linux 8.10"},
+      "architecture": {"name": "x86_64"},
+      "organization": {"name": "Enterprise"},
+      "location": {"name": "HQ"},
+      "subscription_status_label": "Fully entitled",
+      "global_status_label": "Warning",
+      "last_report": "2026-08-20T19:20:00Z",
+      "facts": {}
+    }
+  ]
+}

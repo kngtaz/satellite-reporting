@@ -1,0 +1,15 @@
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.3
+  Exclude:
+    - 'backend/db/schema.rb'
+    - 'backend/vendor/**/*'
+    - 'backend/tmp/**/*'
+Layout/LineLength:
+  Max: 120
+Metrics/MethodLength:
+  Max: 30
+Metrics/AbcSize:
+  Max: 35
+Style/Documentation:
+  Enabled: false

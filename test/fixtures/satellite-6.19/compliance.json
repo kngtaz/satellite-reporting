@@ -1,0 +1,1 @@
+{"total":1,"subtotal":1,"page":1,"per_page":250,"results":[{"id":30,"host":"rhel9-app01.example.test","policy":"RHEL 9 DISA STIG","status":"compliant","passed":215,"failed":3,"othered":4,"reported_at":"2026-08-20T18:00:00Z"}]}
