@@ -16,7 +16,7 @@ class CollectorOrchestratorTest < ActiveSupport::TestCase
 
   test "continues after one collector fails" do
     source = SourceSystem.create!(name: "Test", source_type: "satellite", base_url: "https://example.test",
-                                  credentials_prefix: "TEST", enabled: true)
+                                  credential_key: "TEST", enabled: true)
     result = Satellite::CollectorOrchestrator.new(source, collectors: [FailedCollector, SuccessfulCollector]).call
 
     assert_equal "failed", result.first[:status]

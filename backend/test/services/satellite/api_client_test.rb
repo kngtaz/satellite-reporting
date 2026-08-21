@@ -6,7 +6,7 @@ class SatelliteApiClientTest < ActiveSupport::TestCase
       name: "Test Satellite",
       source_type: "satellite",
       base_url: "https://satellite.example.test",
-      credentials_prefix: "TEST",
+      credential_key: "TEST",
       verify_ssl: true,
       enabled: true
     )
